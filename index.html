@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Contact Book</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Contact Book</h1>
+        <p class="subtitle">
+            Manage your personal contacts
+        </p>
+
+        <div class="card">
+            <h2>Add New Contact</h2>
+
+            <label>Full Name</label>
+            <input type="text" id="name"
+                   placeholder="Enter contact name">
+
+            <label>Phone Number</label>
+            <input type="tel" id="phone"
+                   placeholder="Enter phone number">
+
+            <button onclick="addContact()">
+                + Add Contact
+            </button>
+        </div>
+
+        <div class="card">
+            <h2>My Contacts</h2>
+
+            <input type="text" id="search"
+                   placeholder="Search contacts..."
+                   oninput="displayContacts()">
+
+            <div id="contactList"></div>
+        </div>
+
+        <footer>Contact Book Management System</footer>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
