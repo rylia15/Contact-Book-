@@ -1,4 +1,4 @@
-# ☢️ Contact Book: Doomsday Edition
+#  Contact Book: Doomsday Edition
 
 ## Project Description
 
